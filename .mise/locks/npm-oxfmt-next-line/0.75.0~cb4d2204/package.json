@@ -1,0 +1,8 @@
+{
+	"name": "mise-npm-install",
+	"private": true,
+	"dependencies":
+	{
+		"oxfmt-next-line": "0.75.0"
+	}
+}
