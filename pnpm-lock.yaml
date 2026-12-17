@@ -201,13 +201,13 @@ importers:
         version: 11.0.3(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))
       '@storybook/addon-vitest':
         specifier: ^11.0.3
-        version: 11.0.3(@vitest/browser@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2)
+        version: 11.0.3(@vitest/browser@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2)
       '@storybook/react-vite':
         specifier: ^11.0.3
-        version: 11.0.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)
+        version: 11.0.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)
       '@storybook/test-runner':
         specifier: ^0.26.1
-        version: 0.26.1(@swc/helpers@0.5.23)(@types/node@26.6.11)(debug@4.4.3(supports-color@8.1.1))(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(supports-color@8.1.1)
+        version: 0.26.1(@swc/helpers@0.5.23)(@types/node@26.6.12)(debug@4.4.3(supports-color@8.1.1))(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(supports-color@8.1.1)
       '@tanstack/react-query-devtools':
         specifier: ^5.108.7
         version: 5.108.7(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@types/react@19.3.3)(react@19.3.1)
@@ -215,8 +215,8 @@ importers:
         specifier: ^16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/node':
-        specifier: ^26.6.11
-        version: 26.6.11
+        specifier: ^26.6.12
+        version: 26.6.12
       '@types/react':
         specifier: ^19.3.3
         version: 19.3.3
@@ -225,7 +225,7 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       '@vitejs/plugin-react':
         specifier: ^6.3.1
-        version: 6.3.1(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))
+        version: 6.3.1(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))
       eslint:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -255,13 +255,13 @@ importers:
         version: 7.0.2
       vite:
         specifier: npm:@voidzero-dev/vite-plus-core@1.3.0
-        version: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
+        version: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
       vite-plus:
         specifier: 'catalog:'
-        version: 1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)
+        version: 1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
+        version: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
 
 packages:
 
@@ -1846,8 +1846,8 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/react-dom@19.3.0':
     resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
@@ -5143,7 +5143,7 @@ snapshots:
   '@jest/console@30.4.1':
     dependencies:
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       jest-message-util: 30.4.1
       jest-util: 30.4.1
@@ -5157,7 +5157,7 @@ snapshots:
       '@jest/test-result': 30.4.1
       '@jest/transform': 30.4.1(supports-color@8.1.1)
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       ci-info: 4.4.0
@@ -5165,7 +5165,7 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       graceful-fs: 4.2.11
       jest-changed-files: 30.4.1
-      jest-config: 30.4.2(@types/node@26.6.11)(supports-color@8.1.1)
+      jest-config: 30.4.2(@types/node@26.6.12)(supports-color@8.1.1)
       jest-haste-map: 30.4.1
       jest-message-util: 30.4.1
       jest-regex-util: 30.4.0
@@ -5195,7 +5195,7 @@ snapshots:
     dependencies:
       '@jest/fake-timers': 30.4.1
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       jest-mock: 30.4.1
 
   '@jest/expect-utils@30.4.1':
@@ -5213,7 +5213,7 @@ snapshots:
     dependencies:
       '@jest/types': 30.4.1
       '@sinonjs/fake-timers': 15.4.0
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       jest-message-util: 30.4.1
       jest-mock: 30.4.1
       jest-util: 30.4.1
@@ -5231,7 +5231,7 @@ snapshots:
 
   '@jest/pattern@30.4.0':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       jest-regex-util: 30.4.0
 
   '@jest/reporters@30.4.1(supports-color@8.1.1)':
@@ -5242,7 +5242,7 @@ snapshots:
       '@jest/transform': 30.4.1(supports-color@8.1.1)
       '@jest/types': 30.4.1
       '@jridgewell/trace-mapping': 0.3.31
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       collect-v8-coverage: 1.0.3
       exit-x: 0.2.2
@@ -5318,7 +5318,7 @@ snapshots:
       '@jest/schemas': 30.4.1
       '@types/istanbul-lib-coverage': 2.0.6
       '@types/istanbul-reports': 3.0.4
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@types/yargs': 17.0.35
       chalk: 4.1.2
 
@@ -5780,20 +5780,20 @@ snapshots:
     dependencies:
       storybook: 11.0.3(@types/react@19.3.3)(react@19.3.1)
 
-  '@storybook/addon-vitest@11.0.3(@vitest/browser@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2)':
+  '@storybook/addon-vitest@11.0.3(@vitest/browser@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2)':
     dependencies:
       '@storybook/icons': 2.1.0(react@19.3.1)
       storybook: 11.0.3(@types/react@19.3.3)(react@19.3.1)
     optionalDependencies:
-      '@vitest/browser': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
+      '@vitest/browser': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
     transitivePeerDependencies:
       - react
 
-  '@storybook/builder-vite@11.0.3(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))':
+  '@storybook/builder-vite@11.0.3(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))':
     dependencies:
       storybook: 11.0.3(@types/react@19.3.3)(react@19.3.1)
-      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
+      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
 
   '@storybook/global@5.0.0': {}
 
@@ -5801,15 +5801,15 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@storybook/react-vite@11.0.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)':
+  '@storybook/react-vite@11.0.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)':
     dependencies:
-      '@storybook/builder-vite': 11.0.3(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))
+      '@storybook/builder-vite': 11.0.3(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))
       '@storybook/react': 11.0.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       storybook: 11.0.3(@types/react@19.3.3)(react@19.3.1)
       typescript: 7.0.2
-      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
+      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
     optionalDependencies:
       react-docgen: 8.0.3(supports-color@8.1.1)
       react-docgen-typescript: 2.4.0(typescript@7.0.2)
@@ -5829,7 +5829,7 @@ snapshots:
       react-docgen: 8.0.3(supports-color@8.1.1)
       react-docgen-typescript: 2.4.0(typescript@7.0.2)
 
-  '@storybook/test-runner@0.26.1(@swc/helpers@0.5.23)(@types/node@26.6.11)(debug@4.4.3(supports-color@8.1.1))(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(supports-color@8.1.1)':
+  '@storybook/test-runner@0.26.1(@swc/helpers@0.5.23)(@types/node@26.6.12)(debug@4.4.3(supports-color@8.1.1))(storybook@11.0.3(@types/react@19.3.3)(react@19.3.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/generator': 7.29.8
@@ -5839,14 +5839,14 @@ snapshots:
       '@swc/core': 1.15.33(@swc/helpers@0.5.23)
       '@swc/jest': 0.2.39(@swc/core@1.15.33(@swc/helpers@0.5.23))
       expect-playwright: 0.8.0
-      jest: 30.4.2(@types/node@26.6.11)(supports-color@8.1.1)
+      jest: 30.4.2(@types/node@26.6.12)(supports-color@8.1.1)
       jest-circus: 30.4.2(supports-color@8.1.1)
       jest-environment-node: 30.4.1
       jest-junit: 16.0.0
       jest-process-manager: 0.4.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       jest-runner: 30.4.2(supports-color@8.1.1)
       jest-serializer-html: 7.1.0
-      jest-watch-typeahead: 3.0.1(jest@30.4.2(@types/node@26.6.11)(supports-color@8.1.1))
+      jest-watch-typeahead: 3.0.1(jest@30.4.2(@types/node@26.6.12)(supports-color@8.1.1))
       nyc: 15.1.0(supports-color@8.1.1)
       playwright: 1.65.2
       playwright-core: 1.65.1
@@ -6065,7 +6065,7 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -6086,7 +6086,7 @@ snapshots:
 
   '@types/wait-on@5.3.4':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/yargs-parser@21.0.3': {}
 
@@ -6266,34 +6266,34 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.11.1':
     optional: true
 
-  '@vitejs/plugin-react@6.3.1(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))':
+  '@vitejs/plugin-react@6.3.1(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
+      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
 
-  '@vitest/browser-preview@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)':
+  '@vitest/browser-preview@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)':
     dependencies:
       '@testing-library/dom': 10.4.2
       '@testing-library/user-event': 14.6.7(@testing-library/dom@10.4.2)
-      '@vitest/browser': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
+      '@vitest/browser': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
     transitivePeerDependencies:
       - bufferutil
       - msw
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)':
+  '@vitest/browser@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))
+      '@vitest/mocker': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))
       '@vitest/ui': 5.0.5(vitest@5.1.2)
       '@vitest/utils': 5.0.5
       magic-string: 1.4.5
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
@@ -6301,23 +6301,23 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/mocker@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))':
+  '@vitest/mocker@5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.5
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
+      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
 
-  '@vitest/mocker@5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))':
+  '@vitest/mocker@5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
+      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
 
   '@vitest/pretty-format@5.0.5':
     dependencies:
@@ -6342,7 +6342,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
 
   '@vitest/utils@5.0.5':
     dependencies:
@@ -6350,7 +6350,7 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
 
-  '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)':
+  '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)':
     dependencies:
       '@oxc-project/runtime': 0.154.0
       '@oxc-project/types': 0.154.0
@@ -6358,7 +6358,7 @@ snapshots:
       postcss: 8.5.28
       yuku-parser: 0.19.0
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@voidzero-dev/vite-plus-darwin-arm64': 1.3.0
       '@voidzero-dev/vite-plus-darwin-x64': 1.3.0
       '@voidzero-dev/vite-plus-linux-arm64-gnu': 1.3.0
@@ -7418,7 +7418,7 @@ snapshots:
       '@jest/expect': 30.4.1(supports-color@8.1.1)
       '@jest/test-result': 30.4.1
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       co: 4.6.0
       dedent: 1.7.2
@@ -7438,7 +7438,7 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  jest-cli@30.4.2(@types/node@26.6.11)(supports-color@8.1.1):
+  jest-cli@30.4.2(@types/node@26.6.12)(supports-color@8.1.1):
     dependencies:
       '@jest/core': 30.4.2(supports-color@8.1.1)
       '@jest/test-result': 30.4.1
@@ -7446,7 +7446,7 @@ snapshots:
       chalk: 4.1.2
       exit-x: 0.2.2
       import-local: 3.2.0
-      jest-config: 30.4.2(@types/node@26.6.11)(supports-color@8.1.1)
+      jest-config: 30.4.2(@types/node@26.6.12)(supports-color@8.1.1)
       jest-util: 30.4.1
       jest-validate: 30.4.1
       yargs: 17.7.2
@@ -7457,7 +7457,7 @@ snapshots:
       - supports-color
       - ts-node
 
-  jest-config@30.4.2(@types/node@26.6.11)(supports-color@8.1.1):
+  jest-config@30.4.2(@types/node@26.6.12)(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@jest/get-type': 30.1.0
@@ -7483,7 +7483,7 @@ snapshots:
       slash: 3.0.0
       strip-json-comments: 3.1.1
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
     transitivePeerDependencies:
       - babel-plugin-macros
       - supports-color
@@ -7512,7 +7512,7 @@ snapshots:
       '@jest/environment': 30.4.1
       '@jest/fake-timers': 30.4.1
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       jest-mock: 30.4.1
       jest-util: 30.4.1
       jest-validate: 30.4.1
@@ -7520,7 +7520,7 @@ snapshots:
   jest-haste-map@30.4.1:
     dependencies:
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       anymatch: 3.1.3
       fb-watchman: 2.0.2
       graceful-fs: 4.2.11
@@ -7567,7 +7567,7 @@ snapshots:
   jest-mock@30.4.1:
     dependencies:
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       jest-util: 30.4.1
 
   jest-pnp-resolver@1.2.3(jest-resolve@30.4.1):
@@ -7617,7 +7617,7 @@ snapshots:
       '@jest/test-result': 30.4.1
       '@jest/transform': 30.4.1(supports-color@8.1.1)
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       emittery: 0.13.1
       exit-x: 0.2.2
@@ -7646,7 +7646,7 @@ snapshots:
       '@jest/test-result': 30.4.1
       '@jest/transform': 30.4.1(supports-color@8.1.1)
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       cjs-module-lexer: 2.2.0
       collect-v8-coverage: 1.0.3
@@ -7697,7 +7697,7 @@ snapshots:
   jest-util@30.4.1:
     dependencies:
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       ci-info: 4.4.0
       graceful-fs: 4.2.11
@@ -7712,11 +7712,11 @@ snapshots:
       leven: 3.1.0
       pretty-format: 30.4.1
 
-  jest-watch-typeahead@3.0.1(jest@30.4.2(@types/node@26.6.11)(supports-color@8.1.1)):
+  jest-watch-typeahead@3.0.1(jest@30.4.2(@types/node@26.6.12)(supports-color@8.1.1)):
     dependencies:
       ansi-escapes: 7.3.0
       chalk: 5.6.2
-      jest: 30.4.2(@types/node@26.6.11)(supports-color@8.1.1)
+      jest: 30.4.2(@types/node@26.6.12)(supports-color@8.1.1)
       jest-regex-util: 30.4.0
       jest-watcher: 30.4.1
       slash: 5.1.0
@@ -7727,7 +7727,7 @@ snapshots:
     dependencies:
       '@jest/test-result': 30.4.1
       '@jest/types': 30.4.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       emittery: 0.13.1
@@ -7736,18 +7736,18 @@ snapshots:
 
   jest-worker@30.4.1:
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@ungap/structured-clone': 1.3.1
       jest-util: 30.4.1
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jest@30.4.2(@types/node@26.6.11)(supports-color@8.1.1):
+  jest@30.4.2(@types/node@26.6.12)(supports-color@8.1.1):
     dependencies:
       '@jest/core': 30.4.2(supports-color@8.1.1)
       '@jest/types': 30.4.1
       import-local: 3.2.0
-      jest-cli: 30.4.2(@types/node@26.6.11)(supports-color@8.1.1)
+      jest-cli: 30.4.2(@types/node@26.6.12)(supports-color@8.1.1)
     transitivePeerDependencies:
       - '@types/node'
       - babel-plugin-macros
@@ -8318,7 +8318,7 @@ snapshots:
       '@oxc-resolver/binding-win32-arm64-msvc': 11.21.2
       '@oxc-resolver/binding-win32-x64-msvc': 11.21.2
 
-  oxfmt@0.73.0(vite-plus@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)):
+  oxfmt@0.73.0(vite-plus@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -8341,7 +8341,7 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.73.0
       '@oxfmt/binding-win32-ia32-msvc': 0.73.0
       '@oxfmt/binding-win32-x64-msvc': 0.73.0
-      vite-plus: 1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)
+      vite-plus: 1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)
 
   oxlint-tsgolint@7.0.2004:
     optionalDependencies:
@@ -8352,7 +8352,7 @@ snapshots:
       '@oxlint-tsgolint/win32-arm64': 7.0.2004
       '@oxlint-tsgolint/win32-x64': 7.0.2004
 
-  oxlint@1.88.0(oxlint-tsgolint@7.0.2004)(vite-plus@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)):
+  oxlint@1.88.0(oxlint-tsgolint@7.0.2004)(vite-plus@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.88.0
       '@oxlint/binding-android-arm64': 1.88.0
@@ -8374,7 +8374,7 @@ snapshots:
       '@oxlint/binding-win32-ia32-msvc': 1.88.0
       '@oxlint/binding-win32-x64-msvc': 1.88.0
       oxlint-tsgolint: 7.0.2004
-      vite-plus: 1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)
+      vite-plus: 1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)
 
   p-limit@2.3.0:
     dependencies:
@@ -8931,22 +8931,22 @@ snapshots:
       '@types/istanbul-lib-coverage': 2.0.6
       convert-source-map: 2.0.0
 
-  vite-plus@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2):
+  vite-plus@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2):
     dependencies:
       '@oxc-project/types': 0.154.0
       '@oxlint/plugins': 1.88.0
-      '@vitest/browser': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
-      '@vitest/browser-preview': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
-      '@vitest/mocker': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))
+      '@vitest/browser': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
+      '@vitest/browser-preview': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
+      '@vitest/mocker': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))
       '@vitest/pretty-format': 5.0.5
       '@vitest/snapshot': 5.0.5
       '@vitest/spy': 5.0.5
       '@vitest/utils': 5.0.5
-      oxfmt: 0.73.0(vite-plus@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2))
-      oxlint: 1.88.0(oxlint-tsgolint@7.0.2004)(vite-plus@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2))
+      oxfmt: 0.73.0(vite-plus@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2))
+      oxlint: 1.88.0(oxlint-tsgolint@7.0.2004)(vite-plus@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2))
       oxlint-tsgolint: 7.0.2004
-      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
+      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
     optionalDependencies:
       '@voidzero-dev/vite-plus-darwin-arm64': 1.3.0
       '@voidzero-dev/vite-plus-darwin-x64': 1.3.0
@@ -8992,10 +8992,10 @@ snapshots:
       - vue-tsc
       - yaml
 
-  vitest@5.1.2(@types/node@26.6.11)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1):
+  vitest@5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.0.5)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -9006,11 +9006,11 @@ snapshots:
       tinybench: 6.2.3
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
+      vite: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2)'
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@types/node': 26.6.11
-      '@vitest/browser-preview': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
+      '@types/node': 26.6.12
+      '@vitest/browser-preview': 5.0.5(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.2)
       jsdom: 31.0.1
     transitivePeerDependencies:
       - msw
