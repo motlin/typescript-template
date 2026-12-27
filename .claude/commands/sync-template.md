@@ -36,6 +36,50 @@ Everything else — tool versions, hooks, workflows, lint and tool config — is
 
 A sibling not yet on Vite+ needs two prerequisite tasks before any others: add `vite-plus` as a project devDependency (never a global mise `npm:vite-plus` entry), then run `pnpm exec vp migrate`.
 
+## Cloudflare deploys
+
+The template deploys nothing, so there is no file to copy. A sibling that deploys a Worker with Wrangler moves to `cf`, Cloudflare's CLI, with the Vite plugin 2. `~/projects/outlinedb` is the finished example: `packages/web/cloudflare.config.ts`, its `cf-*` justfile recipes, and the `deploy` job in `.github/workflows/push.yml`.
+
+Create one task per sibling with a `wrangler.*` file and no `cloudflare.config.ts`, naming the traps below that apply to it. Do not create a task, and report why, when:
+
+- The Wrangler file has `pages_build_output_dir`. `cf` has no command that deploys to Cloudflare Pages; the site would first have to become a Worker.
+- A dependency needs version 1 of `@cloudflare/vite-plugin`. Check `npm view <package>@latest peerDependencies`; `rwsdk` 1.7.8 does.
+- The site is not built by Vite. This path is only proven with Vite.
+
+### Migrating
+
+- Pin exact versions of `cf` and `@cloudflare/vite-plugin` that pass the version policy. 1.4.0 and 2.2.3 are proven together.
+- Start from a clean worktree, on a branch, and run `pnpm dlx cf@<version> migrate`. Trust the files it writes, not `--dry-run`: the preview prints a generic config that leaves out the Worker's bindings. It exits 1 while follow-up items remain.
+- `cf migrate` never sees flags passed to `wrangler deploy`. Move each `--domain` into `domains` in `cloudflare.config.ts`. Set `workersDev` and `previewUrls` to match what the Worker serves today.
+- Keep `compatibilityDate` and every binding as they were. Compare `.cloudflare/output/v1/workers/default/worker.config.json` with the old Wrangler file line by line.
+- Replace the caret ranges it adds with exact pins, and run `oxfmt-next-line` on the files it touches. Drop the duplicate `node_modules/` line it adds to `.gitignore`.
+- Add `cloudflare.config.ts` to `entry` in `.fallowrc.jsonc`, or Fallow reports it as unused.
+- Remove `wrangler` and the Wrangler file once nothing calls them.
+
+### Traps
+
+- **Durable Objects are one-way.** Once a Worker deploys with `exports`, later deploys cannot go back to `migrations`. Check that every live class appears with the storage it was created with, and that each deleted class has `state: "deleted"`. Say this in the task, and get the user's approval before the first deploy.
+- **The build moves** from `dist/` to `.cloudflare/output/v1/workers/default/`, with the site under `assets/`. Fix tests and scripts that read `dist/`.
+- **Vite plugins now run for the Worker build too.** A plugin that expects `index.html`, such as `serviceWorker()`, needs `applyToEnvironment: ({name}) => name === "client"`.
+- **Undeclared local variables are ignored.** `.dev.vars` only fills names declared with `bindings.secret()`, and does not override `bindings.text()`. Declare a secret only if it is set in production, because `secret()` marks it as required.
+- **Test settings must stay out of the deployed build.** Browser tests that ran `wrangler dev --var` copy `.cloudflare/output` to a temporary folder, add the test values to the copy's `worker.config.json`, and serve it with `vp preview <copy> --config <root>/vite.config.ts`. A site with no Worker code only needs `vp preview`.
+- **`cf d1 migrations apply` writes to production unless given `--local`**, the opposite of Wrangler. It takes the database ID, plus `--dir` for the migrations folder. For tests, `--persist-to <copy>/.cloudflare/state`.
+- **`cf` has its own login.** A local deploy needs `cf auth login` once. CI keeps using `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+
+### Deploy job
+
+```yaml
+- uses: actions/upload-artifact@<template ref>
+  with:
+    name: worker
+    path: .cloudflare/output
+    include-hidden-files: true
+```
+
+Without `include-hidden-files`, the upload skips `.cloudflare` because its name starts with a dot. The deploy job downloads the artifact to the same path, applies D1 migrations if there are any, then runs `node_modules/.bin/cf deploy --prebuilt --no-provision` with `CF_SEND_TELEMETRY: "false"`. `--prebuilt` deploys the exact files the tests ran against, and `--no-provision` stops a mistyped binding from creating a new resource.
+
+Before deploying, the build, unit tests, browser tests, Fallow and `cf deploy --prebuilt --no-provision --dry-run` must pass, and the dry run must list every binding.
+
 ## GitHub Action refs
 
 When a sync changes an action's ref in a managed workflow, bump every other reference to that action in the sibling too. Search for `uses:` of the same `owner/repo` (any subpath, such as `owner/repo/subdir`) across `.github/workflows/*.yml` and `.github/actions/**/action.yml`, including files the template does not manage, and set each one to the same commit SHA and trailing version comment as the template. A project must never pin one action to two refs.
